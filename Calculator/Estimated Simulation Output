@@ -1,0 +1,4 @@
+Time=0  | A= 8 | B= 4 | Operation=00 | Result=12
+Time=10 | A= 8 | B= 4 | Operation=01 | Result=4
+Time=20 | A= 8 | B= 4 | Operation=10 | Result=32
+Time=30 | A= 8 | B= 4 | Operation=11 | Result=2
